@@ -1,4 +1,4 @@
-# PyTorch-Playground
+# Deep-Learning-PyTorch
 
 ---
 
